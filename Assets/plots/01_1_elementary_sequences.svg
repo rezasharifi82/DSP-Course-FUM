@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" style="background:#ffffff;border-radius:10px;border:1px solid #dee2e6;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;">
+  <text x="380.0" y="26" text-anchor="middle" font-size="15" font-weight="700" fill="#1864ab">Elementary Discrete-Time Sequences (Module 01.1)</text>
+
+<rect x="55" y="60" width="320" height="120" fill="#f8f9fa" stroke="#ced4da" stroke-width="1"/>
+<line x1="55" y1="122.4" x2="375" y2="122.4" stroke="#868e96" stroke-width="1.2"/>
+<line x1="165.8" y1="60" x2="165.8" y2="180" stroke="#868e96" stroke-width="1.2"/>
+<text x="215.0" y="52" text-anchor="middle" font-size="12.5" font-weight="600" fill="#343a40">Unit Impulse δ[n]</text>
+<text x="215.0" y="198" text-anchor="middle" font-size="11" fill="#495057">n</text>
+<line x1="67.3" y1="122.4" x2="67.3" y2="122.4" stroke="#e03131" stroke-width="2"/>
+<circle cx="67.3" cy="122.4" r="3.8" fill="#e03131" stroke="#ffffff" stroke-width="1"/>
+<line x1="91.9" y1="122.4" x2="91.9" y2="122.4" stroke="#e03131" stroke-width="2"/>
+<circle cx="91.9" cy="122.4" r="3.8" fill="#e03131" stroke="#ffffff" stroke-width="1"/>
+<line x1="116.5" y1="122.4" x2="116.5" y2="122.4" stroke="#e03131" stroke-width="2"/>
+<circle cx="116.5" cy="122.4" r="3.8" fill="#e03131" stroke="#ffffff" stroke-width="1"/>
+<line x1="141.2" y1="122.4" x2="141.2" y2="122.4" stroke="#e03131" stroke-width="2"/>
+<circle cx="141.2" cy="122.4" r="3.8" fill="#e03131" stroke="#ffffff" stroke-width="1"/>
+<line x1="165.8" y1="122.4" x2="165.8" y2="74.4" stroke="#e03131" stroke-width="2"/>
+<circle cx="165.8" cy="74.4" r="3.8" fill="#e03131" stroke="#ffffff" stroke-width="1"/>
+<line x1="190.4" y1="122.4" x2="190.4" y2="122.4" stroke="#e03131" stroke-width="2"/>
+<circle cx="190.4" cy="122.4" r="3.8" fill="#e03131" stroke="#ffffff" stroke-width="1"/>
+<line x1="215.0" y1="122.4" x2="215.0" y2="122.4" stroke="#e03131" stroke-width="2"/>
+<circle cx="215.0" cy="122.4" r="3.8" fill="#e03131" stroke="#ffffff" stroke-width="1"/>
+<line x1="239.6" y1="122.4" x2="239.6" y2="122.4" stroke="#e03131" stroke-width="2"/>
+<circle cx="239.6" cy="122.4" r="3.8" fill="#e03131" stroke="#ffffff" stroke-width="1"/>
+<line x1="264.2" y1="122.4" x2="264.2" y2="122.4" stroke="#e03131" stroke-width="2"/>
+<circle cx="264.2" cy="122.4" r="3.8" fill="#e03131" stroke="#ffffff" stroke-width="1"/>
+<line x1="288.8" y1="122.4" x2="288.8" y2="122.4" stroke="#e03131" stroke-width="2"/>
+<circle cx="288.8" cy="122.4" r="3.8" fill="#e03131" stroke="#ffffff" stroke-width="1"/>
+<line x1="313.5" y1="122.4" x2="313.5" y2="122.4" stroke="#e03131" stroke-width="2"/>
+<circle cx="313.5" cy="122.4" r="3.8" fill="#e03131" stroke="#ffffff" stroke-width="1"/>
+<line x1="338.1" y1="122.4" x2="338.1" y2="122.4" stroke="#e03131" stroke-width="2"/>
+<circle cx="338.1" cy="122.4" r="3.8" fill="#e03131" stroke="#ffffff" stroke-width="1"/>
+<line x1="362.7" y1="122.4" x2="362.7" y2="122.4" stroke="#e03131" stroke-width="2"/>
+<circle cx="362.7" cy="122.4" r="3.8" fill="#e03131" stroke="#ffffff" stroke-width="1"/>
+<rect x="415" y="60" width="320" height="120" fill="#f8f9fa" stroke="#ced4da" stroke-width="1"/>
+<line x1="415" y1="122.4" x2="735" y2="122.4" stroke="#868e96" stroke-width="1.2"/>
+<line x1="525.8" y1="60" x2="525.8" y2="180" stroke="#868e96" stroke-width="1.2"/>
+<text x="575.0" y="52" text-anchor="middle" font-size="12.5" font-weight="600" fill="#343a40">Unit Step u[n]</text>
+<text x="575.0" y="198" text-anchor="middle" font-size="11" fill="#495057">n</text>
+<line x1="427.3" y1="122.4" x2="427.3" y2="122.4" stroke="#1971c2" stroke-width="2"/>
+<circle cx="427.3" cy="122.4" r="3.8" fill="#1971c2" stroke="#ffffff" stroke-width="1"/>
+<line x1="451.9" y1="122.4" x2="451.9" y2="122.4" stroke="#1971c2" stroke-width="2"/>
+<circle cx="451.9" cy="122.4" r="3.8" fill="#1971c2" stroke="#ffffff" stroke-width="1"/>
+<line x1="476.5" y1="122.4" x2="476.5" y2="122.4" stroke="#1971c2" stroke-width="2"/>
+<circle cx="476.5" cy="122.4" r="3.8" fill="#1971c2" stroke="#ffffff" stroke-width="1"/>
+<line x1="501.2" y1="122.4" x2="501.2" y2="122.4" stroke="#1971c2" stroke-width="2"/>
+<circle cx="501.2" cy="122.4" r="3.8" fill="#1971c2" stroke="#ffffff" stroke-width="1"/>
+<line x1="525.8" y1="122.4" x2="525.8" y2="74.4" stroke="#1971c2" stroke-width="2"/>
+<circle cx="525.8" cy="74.4" r="3.8" fill="#1971c2" stroke="#ffffff" stroke-width="1"/>
+<line x1="550.4" y1="122.4" x2="550.4" y2="74.4" stroke="#1971c2" stroke-width="2"/>
+<circle cx="550.4" cy="74.4" r="3.8" fill="#1971c2" stroke="#ffffff" stroke-width="1"/>
+<line x1="575.0" y1="122.4" x2="575.0" y2="74.4" stroke="#1971c2" stroke-width="2"/>
+<circle cx="575.0" cy="74.4" r="3.8" fill="#1971c2" stroke="#ffffff" stroke-width="1"/>
+<line x1="599.6" y1="122.4" x2="599.6" y2="74.4" stroke="#1971c2" stroke-width="2"/>
+<circle cx="599.6" cy="74.4" r="3.8" fill="#1971c2" stroke="#ffffff" stroke-width="1"/>
+<line x1="624.2" y1="122.4" x2="624.2" y2="74.4" stroke="#1971c2" stroke-width="2"/>
+<circle cx="624.2" cy="74.4" r="3.8" fill="#1971c2" stroke="#ffffff" stroke-width="1"/>
+<line x1="648.8" y1="122.4" x2="648.8" y2="74.4" stroke="#1971c2" stroke-width="2"/>
+<circle cx="648.8" cy="74.4" r="3.8" fill="#1971c2" stroke="#ffffff" stroke-width="1"/>
+<line x1="673.5" y1="122.4" x2="673.5" y2="74.4" stroke="#1971c2" stroke-width="2"/>
+<circle cx="673.5" cy="74.4" r="3.8" fill="#1971c2" stroke="#ffffff" stroke-width="1"/>
+<line x1="698.1" y1="122.4" x2="698.1" y2="74.4" stroke="#1971c2" stroke-width="2"/>
+<circle cx="698.1" cy="74.4" r="3.8" fill="#1971c2" stroke="#ffffff" stroke-width="1"/>
+<line x1="722.7" y1="122.4" x2="722.7" y2="74.4" stroke="#1971c2" stroke-width="2"/>
+<circle cx="722.7" cy="74.4" r="3.8" fill="#1971c2" stroke="#ffffff" stroke-width="1"/>
+<rect x="55" y="225" width="320" height="120" fill="#f8f9fa" stroke="#ced4da" stroke-width="1"/>
+<line x1="55" y1="287.4" x2="375" y2="287.4" stroke="#868e96" stroke-width="1.2"/>
+<line x1="165.8" y1="225" x2="165.8" y2="345" stroke="#868e96" stroke-width="1.2"/>
+<text x="215.0" y="217" text-anchor="middle" font-size="12.5" font-weight="600" fill="#343a40">Decaying Exp (0.75)^n u[n]</text>
+<text x="215.0" y="363" text-anchor="middle" font-size="11" fill="#495057">n</text>
+<line x1="67.3" y1="287.4" x2="67.3" y2="287.4" stroke="#2b8a3e" stroke-width="2"/>
+<circle cx="67.3" cy="287.4" r="3.8" fill="#2b8a3e" stroke="#ffffff" stroke-width="1"/>
+<line x1="91.9" y1="287.4" x2="91.9" y2="287.4" stroke="#2b8a3e" stroke-width="2"/>
+<circle cx="91.9" cy="287.4" r="3.8" fill="#2b8a3e" stroke="#ffffff" stroke-width="1"/>
+<line x1="116.5" y1="287.4" x2="116.5" y2="287.4" stroke="#2b8a3e" stroke-width="2"/>
+<circle cx="116.5" cy="287.4" r="3.8" fill="#2b8a3e" stroke="#ffffff" stroke-width="1"/>
+<line x1="141.2" y1="287.4" x2="141.2" y2="287.4" stroke="#2b8a3e" stroke-width="2"/>
+<circle cx="141.2" cy="287.4" r="3.8" fill="#2b8a3e" stroke="#ffffff" stroke-width="1"/>
+<line x1="165.8" y1="287.4" x2="165.8" y2="239.4" stroke="#2b8a3e" stroke-width="2"/>
+<circle cx="165.8" cy="239.4" r="3.8" fill="#2b8a3e" stroke="#ffffff" stroke-width="1"/>
+<line x1="190.4" y1="287.4" x2="190.4" y2="251.4" stroke="#2b8a3e" stroke-width="2"/>
+<circle cx="190.4" cy="251.4" r="3.8" fill="#2b8a3e" stroke="#ffffff" stroke-width="1"/>
+<line x1="215.0" y1="287.4" x2="215.0" y2="260.4" stroke="#2b8a3e" stroke-width="2"/>
+<circle cx="215.0" cy="260.4" r="3.8" fill="#2b8a3e" stroke="#ffffff" stroke-width="1"/>
+<line x1="239.6" y1="287.4" x2="239.6" y2="267.1" stroke="#2b8a3e" stroke-width="2"/>
+<circle cx="239.6" cy="267.1" r="3.8" fill="#2b8a3e" stroke="#ffffff" stroke-width="1"/>
+<line x1="264.2" y1="287.4" x2="264.2" y2="272.2" stroke="#2b8a3e" stroke-width="2"/>
+<circle cx="264.2" cy="272.2" r="3.8" fill="#2b8a3e" stroke="#ffffff" stroke-width="1"/>
+<line x1="288.8" y1="287.4" x2="288.8" y2="276.0" stroke="#2b8a3e" stroke-width="2"/>
+<circle cx="288.8" cy="276.0" r="3.8" fill="#2b8a3e" stroke="#ffffff" stroke-width="1"/>
+<line x1="313.5" y1="287.4" x2="313.5" y2="278.9" stroke="#2b8a3e" stroke-width="2"/>
+<circle cx="313.5" cy="278.9" r="3.8" fill="#2b8a3e" stroke="#ffffff" stroke-width="1"/>
+<line x1="338.1" y1="287.4" x2="338.1" y2="281.0" stroke="#2b8a3e" stroke-width="2"/>
+<circle cx="338.1" cy="281.0" r="3.8" fill="#2b8a3e" stroke="#ffffff" stroke-width="1"/>
+<line x1="362.7" y1="287.4" x2="362.7" y2="282.6" stroke="#2b8a3e" stroke-width="2"/>
+<circle cx="362.7" cy="282.6" r="3.8" fill="#2b8a3e" stroke="#ffffff" stroke-width="1"/>
+<rect x="415" y="225" width="320" height="120" fill="#f8f9fa" stroke="#ced4da" stroke-width="1"/>
+<line x1="415" y1="287.4" x2="735" y2="287.4" stroke="#868e96" stroke-width="1.2"/>
+<line x1="525.8" y1="225" x2="525.8" y2="345" stroke="#868e96" stroke-width="1.2"/>
+<text x="575.0" y="217" text-anchor="middle" font-size="12.5" font-weight="600" fill="#343a40">Sinusoid cos(πn/4)</text>
+<text x="575.0" y="363" text-anchor="middle" font-size="11" fill="#495057">n</text>
+<line x1="427.3" y1="287.4" x2="427.3" y2="335.4" stroke="#7048e8" stroke-width="2"/>
+<circle cx="427.3" cy="335.4" r="3.8" fill="#7048e8" stroke="#ffffff" stroke-width="1"/>
+<line x1="451.9" y1="287.4" x2="451.9" y2="321.3" stroke="#7048e8" stroke-width="2"/>
+<circle cx="451.9" cy="321.3" r="3.8" fill="#7048e8" stroke="#ffffff" stroke-width="1"/>
+<line x1="476.5" y1="287.4" x2="476.5" y2="287.4" stroke="#7048e8" stroke-width="2"/>
+<circle cx="476.5" cy="287.4" r="3.8" fill="#7048e8" stroke="#ffffff" stroke-width="1"/>
+<line x1="501.2" y1="287.4" x2="501.2" y2="253.5" stroke="#7048e8" stroke-width="2"/>
+<circle cx="501.2" cy="253.5" r="3.8" fill="#7048e8" stroke="#ffffff" stroke-width="1"/>
+<line x1="525.8" y1="287.4" x2="525.8" y2="239.4" stroke="#7048e8" stroke-width="2"/>
+<circle cx="525.8" cy="239.4" r="3.8" fill="#7048e8" stroke="#ffffff" stroke-width="1"/>
+<line x1="550.4" y1="287.4" x2="550.4" y2="253.5" stroke="#7048e8" stroke-width="2"/>
+<circle cx="550.4" cy="253.5" r="3.8" fill="#7048e8" stroke="#ffffff" stroke-width="1"/>
+<line x1="575.0" y1="287.4" x2="575.0" y2="287.4" stroke="#7048e8" stroke-width="2"/>
+<circle cx="575.0" cy="287.4" r="3.8" fill="#7048e8" stroke="#ffffff" stroke-width="1"/>
+<line x1="599.6" y1="287.4" x2="599.6" y2="321.3" stroke="#7048e8" stroke-width="2"/>
+<circle cx="599.6" cy="321.3" r="3.8" fill="#7048e8" stroke="#ffffff" stroke-width="1"/>
+<line x1="624.2" y1="287.4" x2="624.2" y2="335.4" stroke="#7048e8" stroke-width="2"/>
+<circle cx="624.2" cy="335.4" r="3.8" fill="#7048e8" stroke="#ffffff" stroke-width="1"/>
+<line x1="648.8" y1="287.4" x2="648.8" y2="321.3" stroke="#7048e8" stroke-width="2"/>
+<circle cx="648.8" cy="321.3" r="3.8" fill="#7048e8" stroke="#ffffff" stroke-width="1"/>
+<line x1="673.5" y1="287.4" x2="673.5" y2="287.4" stroke="#7048e8" stroke-width="2"/>
+<circle cx="673.5" cy="287.4" r="3.8" fill="#7048e8" stroke="#ffffff" stroke-width="1"/>
+<line x1="698.1" y1="287.4" x2="698.1" y2="253.5" stroke="#7048e8" stroke-width="2"/>
+<circle cx="698.1" cy="253.5" r="3.8" fill="#7048e8" stroke="#ffffff" stroke-width="1"/>
+<line x1="722.7" y1="287.4" x2="722.7" y2="239.4" stroke="#7048e8" stroke-width="2"/>
+<circle cx="722.7" cy="239.4" r="3.8" fill="#7048e8" stroke="#ffffff" stroke-width="1"/>
+</svg>

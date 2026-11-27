@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 270" width="760" height="270" style="background:#ffffff;border-radius:10px;border:1px solid #dee2e6;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;">
+  <text x="380.0" y="26" text-anchor="middle" font-size="15" font-weight="700" fill="#1864ab">Heisenberg-Gabor Uncertainty: Narrowband vs. Wideband STFT Tiling</text>
+
+<rect x="55" y="60" width="310" height="165" fill="#e7f5ff" stroke="#1971c2" stroke-width="1.5"/>
+<line x1="55" y1="80.6" x2="365" y2="80.6" stroke="#74c0fc" stroke-width="1"/>
+<line x1="55" y1="101.2" x2="365" y2="101.2" stroke="#74c0fc" stroke-width="1"/>
+<line x1="55" y1="121.9" x2="365" y2="121.9" stroke="#74c0fc" stroke-width="1"/>
+<line x1="55" y1="142.5" x2="365" y2="142.5" stroke="#74c0fc" stroke-width="1"/>
+<line x1="55" y1="163.1" x2="365" y2="163.1" stroke="#74c0fc" stroke-width="1"/>
+<line x1="55" y1="183.8" x2="365" y2="183.8" stroke="#74c0fc" stroke-width="1"/>
+<line x1="55" y1="204.4" x2="365" y2="204.4" stroke="#74c0fc" stroke-width="1"/>
+<line x1="158.3" y1="60" x2="158.3" y2="225" stroke="#74c0fc" stroke-width="1"/>
+<line x1="261.7" y1="60" x2="261.7" y2="225" stroke="#74c0fc" stroke-width="1"/>
+<text x="210" y="48" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1864ab">Narrowband (Long Window): Great Freq, Blurry Time</text>
+<text x="210" y="245" text-anchor="middle" font-size="11" fill="#495057">Time (Δt large) →</text>
+<rect x="415" y="60" width="310" height="165" fill="#ebfbee" stroke="#2b8a3e" stroke-width="1.5"/>
+<line x1="415" y1="115.0" x2="725" y2="115.0" stroke="#69db7c" stroke-width="1"/>
+<line x1="415" y1="170.0" x2="725" y2="170.0" stroke="#69db7c" stroke-width="1"/>
+<line x1="453.8" y1="60" x2="453.8" y2="225" stroke="#69db7c" stroke-width="1"/>
+<line x1="492.5" y1="60" x2="492.5" y2="225" stroke="#69db7c" stroke-width="1"/>
+<line x1="531.2" y1="60" x2="531.2" y2="225" stroke="#69db7c" stroke-width="1"/>
+<line x1="570.0" y1="60" x2="570.0" y2="225" stroke="#69db7c" stroke-width="1"/>
+<line x1="608.8" y1="60" x2="608.8" y2="225" stroke="#69db7c" stroke-width="1"/>
+<line x1="647.5" y1="60" x2="647.5" y2="225" stroke="#69db7c" stroke-width="1"/>
+<line x1="686.2" y1="60" x2="686.2" y2="225" stroke="#69db7c" stroke-width="1"/>
+<text x="570" y="48" text-anchor="middle" font-size="12.5" font-weight="600" fill="#2b8a3e">Wideband (Short Window): Great Time, Blurry Freq</text>
+<text x="570" y="245" text-anchor="middle" font-size="11" fill="#495057">Time (Δt small) →</text>
+</svg>

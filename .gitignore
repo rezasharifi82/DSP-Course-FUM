@@ -1,0 +1,12 @@
+# Excluded directory containing source slides and textbooks
+Not_Include/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Obsidian local settings and trash
+.obsidian/
+.trash/
